@@ -40,6 +40,12 @@ jobs:
             artifact_name: libretto
             asset_name: libretto-macos-aarch64
 
+          # macOS Apple Intel
+          - os: macos-latest
+            target: x86_64-apple-darwin
+            artifact_name: libretto
+            asset_name: libretto-macos-x86_64
+
           # Windows x86_64
           - os: windows-latest
             target: x86_64-pc-windows-msvc
